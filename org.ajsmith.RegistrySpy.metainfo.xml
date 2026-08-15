@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="desktop-application">
+    <metadata_license>CC-BY-SA-4.0</metadata_license>
+    <project_license>GPL-3.0-only</project_license>
+    <id>org.ajsmith.RegistrySpy</id>
+    <name>Registry Spy</name>
+    <summary>Browse Windows registry files</summary>
+    <description>
+        <p>This utility lets you view, browse, and explore Windows raw registry files.</p>
+        <p>Features include:</p>
+        <ul>
+            <li>Fast on-the-fly parsing with no upfront overhead</li>
+            <li>Open multiple hives at a time</li>
+            <li>Searching</li>
+            <li>Hex viewer</li>
+            <li>Modification timestamps</li>
+        </ul>
+    </description>
+    <developer id="org.ajsmith">
+        <name translatable="no">Andy Smith</name>
+    </developer>
+    <launchable type="desktop-id">org.ajsmith.RegistrySpy.desktop</launchable>
+    <requires>
+        <internet>offline-only</internet>
+    </requires>
+    <recommends>
+        <display_length compare="ge">1200</display_length>
+        <control>pointing</control>
+        <control>keyboard</control>
+    </recommends>
+    <content_rating type="oars-1.0"></content_rating>
+    <categories>
+        <category>Development</category>
+    </categories>
+    <keywords>
+        <keyword>windows</keyword>
+        <keyword>regedit</keyword>
+        <keyword>hive</keyword>
+        <keyword>forensic</keyword>
+    </keywords>
+    <url type="homepage">https://ajsmith.org/projects/registry-spy/</url>
+    <url type="bugtracker">https://github.com/andyjsmith/Registry-Spy/issues</url>
+    <url type="vcs-browser">https://github.com/andyjsmith/Registry-Spy</url>
+    <releases>
+        <release version="1.1.0" date="2023-04-14" urgency="low">
+            <url type="details">https://github.com/andyjsmith/Registry-Spy/releases/tag/v1.1.0</url>
+            <description>
+                <p>Updates:</p>
+                <ul>
+                    <li>Dark mode support</li>
+                    <li>Adds ASCII/plaintext viewer to hex viewer</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.0.2" date="2022-02-20" urgency="low">
+            <url type="details">https://github.com/andyjsmith/Registry-Spy/releases/tag/v1.0.2</url>
+            <description>
+                <p>Fixes URI parsing and hive prefix removal error that would occur if hive prefix was the same as somewhere else in the path.</p>
+            </description>
+        </release>
+        <release version="1.0.0" date="2021-11-06" urgency="low">
+            <url type="details">https://github.com/andyjsmith/Registry-Spy/releases/tag/v1.0.0</url>
+            <description>
+                <p>First stable release.</p>
+            </description>
+        </release>
+    </releases>
+    <screenshots>
+        <screenshot type="default">
+            <caption>Main window with two registery hives loaded</caption>
+            <image type="source">https://raw.githubusercontent.com/andyjsmith/Registry-Spy/d0f623fa56964cc17ba5199d82814437d4b03cc6/screenshots/main.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Find dialog with example search query</caption>
+            <image type="source">https://raw.githubusercontent.com/andyjsmith/Registry-Spy/d0f623fa56964cc17ba5199d82814437d4b03cc6/screenshots/find.png</image>
+        </screenshot>
+    </screenshots>
+</component>

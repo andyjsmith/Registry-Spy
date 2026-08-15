@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.5
+Type=Application
+Name=Registry Spy
+Comment=Browser for raw Windows registry files
+GenericName=Windows Registry Browser
+Exec=registryspy
+Icon=org.ajsmith.RegistrySpy
+Categories=Development
+Keywords=windows;regedit;hive;forensic
